@@ -22,13 +22,13 @@ Calls database.resetDB
 ## /room/ -> roomView -> room.html OR views.roomAudit IF POST
 Has the form to ask what room you are auditing. If you POST a room name, it redirects to /room/<room>.
 
-## /room/<room>/ -> roomAudit -> roomAudit.html
+## /room/\<room\>/ -> roomAudit -> roomAudit.html
 Shows what items have / haven't been found in the room yet. If POST, executes the found item into the db.
 
 ## /item/ -> itemView -> item.html OR views.itemAudit IF POST
 Has the form to ask what item you are inquiring about. If POST, redirects to /item/<item>/
 
-## /item/<item>/ -> itemAudit -> itemAudit.html
+## /item/\<item\>/ -> itemAudit -> itemAudit.html
 Queries about the given item, and if POST with a room name, sets that items roomFound to said room. 
 
 ## divByZero(numer,denom) -> result
